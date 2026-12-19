@@ -1,0 +1,82 @@
+[
+  {
+    "id": "0001",
+    "marketplace": "amazon",
+    "producto": "portatil",
+    "precio_producto": "4000",
+    "total_cupon": "20",
+    "unidades": "euros"
+  },
+  {
+    "id": "0002",
+    "marketplace": "amazon",
+    "producto": "raton",
+    "precio_producto": "25",
+    "total_cupon": "5",
+    "unidades": "euros"
+  },
+  {
+    "id": "0003",
+    "marketplace": "ebay",
+    "producto": "teclado",
+    "precio_producto": "60",
+    "total_cupon": "10",
+    "unidades": "euros"
+  },
+  {
+    "id": "0004",
+    "marketplace": "amazon",
+    "producto": "monitor",
+    "precio_producto": "250",
+    "total_cupon": "25",
+    "unidades": "euros"
+  },
+  {
+    "id": "0005",
+    "marketplace": "ebay",
+    "producto": "auriculares",
+    "precio_producto": "80",
+    "total_cupon": "15",
+    "unidades": "euros"
+  },
+  {
+    "id": "0006",
+    "marketplace": "amazon",
+    "producto": "webcam",
+    "precio_producto": "45",
+    "total_cupon": "8",
+    "unidades": "euros"
+  },
+  {
+    "id": "0007",
+    "marketplace": "ebay",
+    "producto": "impresora",
+    "precio_producto": "180",
+    "total_cupon": "20",
+    "unidades": "euros"
+  },
+  {
+    "id": "0008",
+    "marketplace": "amazon",
+    "producto": "disco_duro",
+    "precio_producto": "100",
+    "total_cupon": "12",
+    "unidades": "euros"
+  },
+  {
+    "id": "0009",
+    "marketplace": "ebay",
+    "producto": "tablet",
+    "precio_producto": "320",
+    "total_cupon": "30",
+    "unidades": "euros"
+  },
+  {
+    "id": "0010",
+    "marketplace": "amazon",
+    "producto": "altavoz",
+    "precio_producto": "55",
+    "total_cupon": "10",
+    "unidades": "euros"
+  }
+]
